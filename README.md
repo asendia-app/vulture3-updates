@@ -1,1 +1,1 @@
-# vulture3-updates
+Vulture3 release repository
